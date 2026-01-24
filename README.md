@@ -1,5 +1,7 @@
 # PythonAssignment
-This repo consists of all the python assignments -1 from tutedude
+This repo consists of all the python assignments from tutedude
+
+### **Assignment-1**
 
 We need to complete 2 Tasks:
 
@@ -18,3 +20,20 @@ We created a python script to perform the following operations:
 3. Prints a personalized greeting message using the full name.
 
 file name: Assignment_1/Task_2.py
+
+### **Assignment-2**
+
+We need to complete 2 Tasks:
+Task 1:
+We created a python script to perform the following operations:
+1. Takes a numbers as input from the user.
+2. Check whether the number is even or odd.
+3. Print the result.
+
+file name: Assignment_2/Task_1.py
+Task 2:
+We created a python script to perform the following operations:
+1. Write a program to calculate sum of all integers from 1 to 50 using for loop.
+2. Print the result.
+
+file name: Assignment_2/Task_2.py
